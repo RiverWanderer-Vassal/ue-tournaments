@@ -1,0 +1,568 @@
+{
+  "format": "ccue-tournament/1",
+  "game": "CCN",
+  "id": "OT2026",
+  "name": "OT2026 Open Tournament",
+  "organiser": "Mark McG",
+  "updated": "2026-12-30",
+  "host": {
+    "site": "commandsandcolors.net",
+    "idKind": "ccnet"
+  },
+  "links": {
+    "main": "https://www.commandsandcolors.net/napoleonics/articles/tournaments/open-tournaments/ot2026.html",
+    "rules": "https://www.commandsandcolors.net/napoleonics/articles/tournaments/open-tournaments/open-tournament-rules.html",
+    "forum": "https://www.commandsandcolors.net/napoleonics/forum/4-general/7149-signup.html"
+  },
+  "standard": {
+    "options": []
+  },
+  "structure": [
+    {
+      "stage": "swiss",
+      "rounds": 5,
+      "match": "bothSides",
+      "scoring": "OT",
+      "ties": [
+        "points",
+        "banners"
+      ]
+    },
+    {
+      "stage": "knockout",
+      "from": "top8",
+      "match": "bothSides",
+      "ties": [
+        "banners",
+        "blocksLost",
+        "playoff"
+      ]
+    }
+  ],
+  "players": [
+    {
+      "name": "Asterisk1"
+    },
+    {
+      "name": "grecian formula"
+    },
+    {
+      "name": "charlescab"
+    },
+    {
+      "name": "jfardette"
+    },
+    {
+      "name": "Commtom"
+    },
+    {
+      "name": "Kandras78"
+    },
+    {
+      "name": "Craterus"
+    },
+    {
+      "name": "kfan"
+    },
+    {
+      "name": "Dawnreader"
+    },
+    {
+      "name": "Mark-McG"
+    },
+    {
+      "name": "EZPickins"
+    },
+    {
+      "name": "pdowd"
+    },
+    {
+      "name": "fundyx"
+    },
+    {
+      "name": "RiverWanderer"
+    },
+    {
+      "name": "gdnuke"
+    },
+    {
+      "name": "scipio1zama"
+    },
+    {
+      "name": "Gileforn"
+    },
+    {
+      "name": "soul1st"
+    },
+    {
+      "name": "GomJabbar"
+    },
+    {
+      "name": "stephent"
+    },
+    {
+      "name": "Gonzo"
+    },
+    {
+      "name": "toganalper"
+    },
+    {
+      "name": "gotigerssc"
+    },
+    {
+      "name": "wagnat"
+    },
+    {
+      "name": "UjuDiversion"
+    },
+    {
+      "name": "Tucko"
+    },
+    {
+      "name": "Pevans"
+    },
+    {
+      "name": "asyncritus"
+    }
+  ],
+  "rounds": [
+    {
+      "round": "R1",
+      "scenario": "A306",
+      "due": "2026-08-30",
+      "page": "https://www.commandsandcolors.net/napoleonics/articles/tournaments/open-tournaments/ot2026/round-1.html",
+      "pairs": [
+        {
+          "a": "Asterisk1",
+          "b": "grecian formula"
+        },
+        {
+          "a": "charlescab",
+          "b": "jfardette"
+        },
+        {
+          "a": "Commtom",
+          "b": "Kandras78"
+        },
+        {
+          "a": "Craterus",
+          "b": "kfan"
+        },
+        {
+          "a": "Dawnreader",
+          "b": "Mark-McG"
+        },
+        {
+          "a": "EZPickins",
+          "b": "pdowd"
+        },
+        {
+          "a": "fundyx",
+          "b": "RiverWanderer"
+        },
+        {
+          "a": "gdnuke",
+          "b": "scipio1zama"
+        },
+        {
+          "a": "Gileforn",
+          "b": "soul1st"
+        },
+        {
+          "a": "GomJabbar",
+          "b": "stephent"
+        },
+        {
+          "a": "Gonzo",
+          "b": "toganalper"
+        },
+        {
+          "a": "gotigerssc",
+          "b": "wagnat"
+        },
+        {
+          "a": "UjuDiversion",
+          "b": "Tucko"
+        },
+        {
+          "a": "Pevans",
+          "b": "EZPickins"
+        }
+      ]
+    },
+    {
+      "round": "R2",
+      "scenario": "M505",
+      "due": "2026-09-30",
+      "page": "https://www.commandsandcolors.net/napoleonics/articles/tournaments/open-tournaments/ot2026/round-2.html",
+      "pairs": [
+        {
+          "a": "Craterus",
+          "b": "Mark-McG"
+        },
+        {
+          "a": "Gileforn",
+          "b": "pdowd"
+        },
+        {
+          "a": "Gonzo",
+          "b": "RiverWanderer"
+        },
+        {
+          "a": "jfardette",
+          "b": "Tucko"
+        },
+        {
+          "a": "Kandras78",
+          "b": "stephent"
+        },
+        {
+          "a": "wagnat",
+          "b": "scipio1zama"
+        },
+        {
+          "a": "Asterisk1",
+          "b": "Pevans"
+        },
+        {
+          "a": "EZPickins",
+          "b": "grecian formula"
+        },
+        {
+          "a": "gdnuke",
+          "b": "charlescab"
+        },
+        {
+          "a": "Commtom",
+          "b": "kfan"
+        },
+        {
+          "a": "Dawnreader",
+          "b": "soul1st"
+        },
+        {
+          "a": "fundyx",
+          "b": "toganalper"
+        },
+        {
+          "a": "GomJabbar",
+          "b": "UjuDiversion"
+        },
+        {
+          "a": "gotigerssc",
+          "b": "asyncritus"
+        }
+      ]
+    },
+    {
+      "round": "R3",
+      "scenario": "B003",
+      "due": "2026-10-31",
+      "page": "https://www.commandsandcolors.net/napoleonics/articles/tournaments/open-tournaments/ot2026/round-3.html",
+      "pairs": [
+        {
+          "a": "Gileforn",
+          "b": "RiverWanderer"
+        },
+        {
+          "a": "jfardette",
+          "b": "Craterus"
+        },
+        {
+          "a": "Kandras78",
+          "b": "wagnat"
+        },
+        {
+          "a": "stephent",
+          "b": "Mark-McG"
+        },
+        {
+          "a": "Asterisk1",
+          "b": "toganalper"
+        },
+        {
+          "a": "grecian formula",
+          "b": "scipio1zama"
+        },
+        {
+          "a": "pdowd",
+          "b": "GomJabbar"
+        },
+        {
+          "a": "Tucko",
+          "b": "gdnuke"
+        },
+        {
+          "a": "Pevans",
+          "b": "soul1st"
+        },
+        {
+          "a": "kfan",
+          "b": "Gonzo"
+        },
+        {
+          "a": "EZPickins",
+          "b": "charlescab"
+        },
+        {
+          "a": "Commtom",
+          "b": "gotigerssc"
+        },
+        {
+          "a": "Dawnreader",
+          "b": "UjuDiversion"
+        },
+        {
+          "a": "fundyx",
+          "b": "asyncritus"
+        }
+      ]
+    },
+    {
+      "round": "R4",
+      "scenario": "S118",
+      "due": "2026-11-30",
+      "page": "https://www.commandsandcolors.net/napoleonics/articles/tournaments/open-tournaments/ot2026/round-4.html",
+      "pairs": [
+        {
+          "a": "Gileforn",
+          "b": "Craterus"
+        },
+        {
+          "a": "RiverWanderer",
+          "b": "jfardette"
+        },
+        {
+          "a": "Mark-McG",
+          "b": "grecian formula"
+        },
+        {
+          "a": "Kandras78",
+          "b": "pdowd"
+        },
+        {
+          "a": "wagnat",
+          "b": "Pevans"
+        },
+        {
+          "a": "toganalper",
+          "b": "gdnuke"
+        },
+        {
+          "a": "Asterisk1",
+          "b": "Gonzo"
+        },
+        {
+          "a": "stephent",
+          "b": "scipio1zama"
+        },
+        {
+          "a": "GomJabbar",
+          "b": "fundyx"
+        },
+        {
+          "a": "kfan",
+          "b": "gotigerssc"
+        },
+        {
+          "a": "soul1st",
+          "b": "UjuDiversion"
+        },
+        {
+          "a": "charlescab",
+          "b": "EZPickins"
+        },
+        {
+          "a": "Commtom",
+          "b": "asyncritus"
+        }
+      ]
+    },
+    {
+      "round": "R5",
+      "scenario": "P406",
+      "due": "2027-01-17",
+      "page": "https://www.commandsandcolors.net/napoleonics/articles/tournaments/open-tournaments/ot2026/round-5.html",
+      "pairs": [
+        {
+          "a": "Craterus",
+          "b": "Mark-McG"
+        },
+        {
+          "a": "RiverWanderer",
+          "b": "toganalper"
+        },
+        {
+          "a": "scipio1zama",
+          "b": "EZPickins"
+        },
+        {
+          "a": "asyncritus",
+          "b": "UjuDiversion"
+        },
+        {
+          "a": "Gileforn",
+          "b": "Kandras78"
+        },
+        {
+          "a": "Pevans",
+          "b": "grecian formula"
+        },
+        {
+          "a": "jfardette",
+          "b": "Gonzo"
+        },
+        {
+          "a": "wagnat",
+          "b": "stephent"
+        },
+        {
+          "a": "pdowd",
+          "b": "soul1st"
+        },
+        {
+          "a": "gdnuke",
+          "b": "fundyx"
+        },
+        {
+          "a": "Asterisk1",
+          "b": "gotigerssc"
+        },
+        {
+          "a": "GomJabbar",
+          "b": "Commtom"
+        },
+        {
+          "a": "kfan",
+          "b": "Dawnreader"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "round": "R5",
+      "a": "Craterus",
+      "b": "Mark-McG",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        8,
+        6
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R5",
+      "a": "Craterus",
+      "b": "Mark-McG",
+      "game": 2,
+      "sides": [
+        "TOP",
+        "BOTTOM"
+      ],
+      "banners": [
+        2,
+        8
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R5",
+      "a": "RiverWanderer",
+      "b": "toganalper",
+      "game": 1,
+      "sides": [
+        "TOP",
+        "BOTTOM"
+      ],
+      "banners": [
+        4,
+        8
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R5",
+      "a": "RiverWanderer",
+      "b": "toganalper",
+      "game": 2,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        8,
+        2
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R5",
+      "a": "scipio1zama",
+      "b": "EZPickins",
+      "game": 1,
+      "sides": [
+        "TOP",
+        "BOTTOM"
+      ],
+      "banners": [
+        8,
+        7
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R5",
+      "a": "scipio1zama",
+      "b": "EZPickins",
+      "game": 2,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        8,
+        2
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R5",
+      "a": "asyncritus",
+      "b": "UjuDiversion",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        8,
+        4
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R5",
+      "a": "asyncritus",
+      "b": "UjuDiversion",
+      "game": 2,
+      "sides": [
+        "TOP",
+        "BOTTOM"
+      ],
+      "banners": [
+        6,
+        8
+      ],
+      "status": "played"
+    }
+  ],
+  "reporting": {
+    "mode": "forum",
+    "film": false
+  }
+}

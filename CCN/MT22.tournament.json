@@ -1,0 +1,507 @@
+{
+  "format": "ccue-tournament/1",
+  "game": "CCN",
+  "id": "MT22",
+  "name": "MT22 New Epic scenarios",
+  "organiser": "Mark McG",
+  "updated": "2026-12-30",
+  "host": {
+    "site": "commandsandcolors.net",
+    "idKind": "ccnet"
+  },
+  "links": {
+    "main": "https://www.commandsandcolors.net/napoleonics/articles/tournaments/mini-tournaments/mt22-new-epic-scenarios.html",
+    "rules": "https://www.commandsandcolors.net/napoleonics/articles/tournaments/mini-tournaments/mt-rules.html",
+    "forum": "https://www.commandsandcolors.net/napoleonics/forum/4-general/7192-mt22-new-epic-scenarios.html"
+  },
+  "standard": {
+    "options": []
+  },
+  "structure": [
+    {
+      "stage": "groups",
+      "match": "single",
+      "scoring": "banners",
+      "ties": [
+        "blocksLost"
+      ]
+    }
+  ],
+  "players": [
+    {
+      "name": "Craterus",
+      "group": "French"
+    },
+    {
+      "name": "Dawnreader",
+      "group": "French"
+    },
+    {
+      "name": "Gileforn",
+      "group": "French"
+    },
+    {
+      "name": "Gonzo",
+      "group": "French"
+    },
+    {
+      "name": "Eugen82",
+      "group": "French"
+    },
+    {
+      "name": "kfan",
+      "group": "Allies"
+    },
+    {
+      "name": "Mark-McG",
+      "group": "Allies"
+    },
+    {
+      "name": "RiverWanderer",
+      "group": "Allies"
+    },
+    {
+      "name": "rjvonline",
+      "group": "Allies"
+    },
+    {
+      "name": "soul1st",
+      "group": "Allies"
+    },
+    {
+      "name": "wagnat",
+      "group": "Allies"
+    }
+  ],
+  "rounds": [
+    {
+      "round": "R1",
+      "scenario": "EPIC13",
+      "due": "2027-01-07",
+      "pairs": [
+        {
+          "a": "Craterus",
+          "b": "Mark-McG",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Dawnreader",
+          "b": "RiverWanderer",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gileforn",
+          "b": "rjvonline",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gonzo",
+          "b": "soul1st",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Eugen82",
+          "b": "wagnat",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        }
+      ]
+    },
+    {
+      "round": "R2",
+      "scenario": "EPIC14",
+      "due": "2027-01-07",
+      "pairs": [
+        {
+          "a": "Craterus",
+          "b": "RiverWanderer",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Dawnreader",
+          "b": "rjvonline",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gileforn",
+          "b": "soul1st",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gonzo",
+          "b": "wagnat",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Eugen82",
+          "b": "kfan",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        }
+      ]
+    },
+    {
+      "round": "R3",
+      "scenario": "EPIC15",
+      "due": "2027-01-07",
+      "pairs": [
+        {
+          "a": "Craterus",
+          "b": "rjvonline",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Dawnreader",
+          "b": "soul1st",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gileforn",
+          "b": "wagnat",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gonzo",
+          "b": "kfan",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Eugen82",
+          "b": "Mark-McG",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        }
+      ]
+    },
+    {
+      "round": "R4",
+      "scenario": "EPIC16",
+      "due": "2027-01-07",
+      "pairs": [
+        {
+          "a": "Craterus",
+          "b": "soul1st",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Dawnreader",
+          "b": "wagnat",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gileforn",
+          "b": "kfan",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gonzo",
+          "b": "Mark-McG",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Eugen82",
+          "b": "RiverWanderer",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        }
+      ]
+    },
+    {
+      "round": "R5",
+      "scenario": "EPIC17",
+      "due": "2027-01-07",
+      "pairs": [
+        {
+          "a": "Craterus",
+          "b": "wagnat",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Dawnreader",
+          "b": "kfan",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gileforn",
+          "b": "Mark-McG",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gonzo",
+          "b": "RiverWanderer",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Eugen82",
+          "b": "rjvonline",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        }
+      ]
+    },
+    {
+      "round": "R6",
+      "scenario": "EPIC18",
+      "due": "2027-01-07",
+      "pairs": [
+        {
+          "a": "Craterus",
+          "b": "kfan",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Dawnreader",
+          "b": "Mark-McG",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gileforn",
+          "b": "RiverWanderer",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Gonzo",
+          "b": "rjvonline",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        },
+        {
+          "a": "Eugen82",
+          "b": "soul1st",
+          "game1": {
+            "a": "BOTTOM"
+          }
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "round": "R1",
+      "a": "Gileforn",
+      "b": "rjvonline",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        16,
+        2
+      ],
+      "blocksLost": [
+        22,
+        48
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R1",
+      "a": "Gonzo",
+      "b": "soul1st",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        16,
+        7
+      ],
+      "blocksLost": [
+        41,
+        59
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R2",
+      "a": "Craterus",
+      "b": "RiverWanderer",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        18,
+        11
+      ],
+      "blocksLost": [
+        64,
+        62
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R2",
+      "a": "Eugen82",
+      "b": "kfan",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        18,
+        5
+      ],
+      "blocksLost": [
+        45,
+        73
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R3",
+      "a": "Gonzo",
+      "b": "kfan",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        15,
+        7
+      ],
+      "blocksLost": [
+        36,
+        53
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R4",
+      "a": "Eugen82",
+      "b": "RiverWanderer",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        14,
+        9
+      ],
+      "blocksLost": [
+        46,
+        58
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R5",
+      "a": "Eugen82",
+      "b": "rjvonline",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        11,
+        15
+      ],
+      "blocksLost": [
+        58,
+        62
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R6",
+      "a": "Craterus",
+      "b": "kfan",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        15,
+        4
+      ],
+      "blocksLost": [
+        32,
+        74
+      ],
+      "status": "played"
+    },
+    {
+      "round": "R6",
+      "a": "Gonzo",
+      "b": "rjvonline",
+      "game": 1,
+      "sides": [
+        "BOTTOM",
+        "TOP"
+      ],
+      "banners": [
+        10,
+        4
+      ],
+      "blocksLost": [
+        32,
+        35
+      ],
+      "status": "played"
+    }
+  ],
+  "reporting": {
+    "mode": "forum",
+    "film": false
+  }
+}

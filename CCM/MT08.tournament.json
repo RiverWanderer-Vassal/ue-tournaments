@@ -1,0 +1,36 @@
+{
+  "format": "ccue-tournament/1",
+  "game": "CCM",
+  "id": "MT08",
+  "name": "MT08 Fall of the King",
+  "organiser": "Mark McG",
+  "updated": "2026-12-29",
+  "placeholder": true,
+  "note": "the organiser has not yet published the groups, pairings or dates. The players are the forum sign-ups so far (6, to 29 December), split into groups here only to try the module.",
+  "host": { "site": "commandsandcolors.net", "idKind": "ccnet", "signup": "https://www.commandsandcolors.net/medieval/articles/tournaments/mini-tournaments/mt08-war-of-the-roses-fall-of-the-king.html" },
+  "links": { "forum": "https://www.commandsandcolors.net/medieval/forum/tournaments/269-mt08-war-of-the-roses-fall-of-the-king.html" },
+  "standard": { "options": [], "secureDice": true },
+  "structure": [
+    { "stage": "groups", "match": "single", "scoring": "banners", "ties": ["blocksLost"], "advance": 2 },
+    { "stage": "knockout", "match": "bothSides", "from": "groupTop2", "scoring": "banners", "ties": ["blocksLost"] }
+  ],
+  "players": [
+    { "name": "Gileforn", "group": "A" },
+    { "name": "toganalper", "group": "A" },
+    { "name": "gonzo", "group": "B" },
+    { "name": "rjvonline", "group": "B" },
+    { "name": "EZPickins", "group": "A" },
+    { "name": "RiverWanderer", "group": "B" }
+  ],
+  "rounds": [
+    { "round": "training", "scenario": "WOTR01", "training": true },
+    { "round": "R1", "scenario": "WOTR02", "heat": 1, "groupSides": { "A": "TOP", "B": "BOTTOM" } },
+    { "round": "R2", "scenario": "WOTR03", "heat": 2, "groupSides": { "B": "TOP", "A": "BOTTOM" } },
+    { "round": "R3", "scenario": "WOTR04", "heat": 3, "groupSides": { "A": "TOP", "B": "BOTTOM" } },
+    { "round": "R4", "scenario": "WOTR05", "heat": 4, "groupSides": { "B": "TOP", "A": "BOTTOM" } },
+    { "round": "SF", "scenario": "WOTR06", "stage": 1 },
+    { "round": "Final", "scenario": "WOTR07", "stage": 1 }
+  ],
+  "results": [],
+  "reporting": { "mode": "forum", "film": false }
+}
