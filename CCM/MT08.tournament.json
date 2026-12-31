@@ -4,9 +4,9 @@
   "id": "MT08",
   "name": "MT08 Fall of the King",
   "organiser": "Mark McG",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "placeholder": true,
-  "note": "the organiser has not yet published the groups, pairings or dates. The players are the forum sign-ups so far (6, to 29 December), split into groups here only to try the module.",
+  "note": "the organiser has not yet published the groups, pairings or dates. The players are the forum sign-ups so far (8, to 31 December), split into groups here only to try the module.",
   "host": { "site": "commandsandcolors.net", "idKind": "ccnet", "signup": "https://www.commandsandcolors.net/medieval/articles/tournaments/mini-tournaments/mt08-war-of-the-roses-fall-of-the-king.html" },
   "links": { "forum": "https://www.commandsandcolors.net/medieval/forum/tournaments/269-mt08-war-of-the-roses-fall-of-the-king.html" },
   "standard": { "options": [], "secureDice": true },
@@ -20,7 +20,9 @@
     { "name": "gonzo", "group": "B" },
     { "name": "rjvonline", "group": "B" },
     { "name": "EZPickins", "group": "A" },
-    { "name": "RiverWanderer", "group": "B" }
+    { "name": "RiverWanderer", "group": "B" },
+    { "name": "beckerdo", "group": "A" },
+    { "name": "David I", "group": "B" }
   ],
   "rounds": [
     { "round": "training", "scenario": "WOTR01", "training": true },
